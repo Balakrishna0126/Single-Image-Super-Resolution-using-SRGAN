@@ -1,7 +1,3 @@
-UBID Final Project - Image Super-Resolution using SRGAN
-
-Student Name: Balakrishna Reddy Dudda  
-UB ID: 50560464
 
 Project Contents:
 1. /Report/UBID final_report.pdf  - Detailed project report (5–7 pages)  
@@ -23,5 +19,6 @@ Dependencies:
 - Python 3.x  
 - PyTorch, torchvision  
 - OpenCV, matplotlib, numpy
+
 
 Submitted for: CSE 573 - Computer Vision & Image Processing
